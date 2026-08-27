@@ -21,6 +21,8 @@ import {
   SiDart,
   SiFlutter,
   SiChartdotjs,
+  SiAlpinedotjs,
+  SiVite,
 } from "react-icons/si";
 import { IconType } from "react-icons";
 
@@ -42,6 +44,7 @@ export interface Project {
   images: ProjectImage[];
   technologies: Technology[];
   demo: string;
+  github?: string;
   type: "Web" | "Mobile";
 }
 
@@ -218,6 +221,7 @@ export const projects: Project[] = [
       },
     ],
     demo: "",
+    github: "https://github.com/rezhajamil/siphani",
     type: "Web",
   },
   {
@@ -266,6 +270,7 @@ export const projects: Project[] = [
       },
     ],
     demo: "",
+    github: "https://github.com/Sistem-Report-Honor/Report-Honor",
     type: "Web",
   },
   {
@@ -750,5 +755,74 @@ export const projects: Project[] = [
     ],
     demo: "",
     type: "Mobile",
+  },
+
+  //Project Web
+  {
+    id: 14,
+    title: "UMKM POS — Point-of-Sale & Inventory System",
+    description:
+      "A multi-tenant POS and inventory management system built for small Indonesian coffee shop businesses (UMKM) with multiple branches. Implements real-time stock validation during checkout with database-level locking to prevent overselling under concurrent transactions, role-based access separating owners (multi-store oversight) from staff (single-store access), and automated multi-branch financial reporting exportable as PDF/Excel.",
+    images: [
+      {
+        url: "/projects/umkm-pos/dashboard-utama.png",
+        alt: "Dashboard Utama",
+      },
+      {
+        url: "/projects/umkm-pos/kasir.png",
+        alt: "Kasir",
+      },
+      {
+        url: "/projects/umkm-pos/laporan-toko.png",
+        alt: "Laporan Toko",
+      },
+      {
+        url: "/projects/umkm-pos/riwayat-pemesanan.png",
+        alt: "Riwayat Pemesanan",
+      },
+      {
+        url: "/projects/umkm-pos/menu-manajemen-toko.png",
+        alt: "Salah satu menu manajemen toko",
+      },
+      {
+        url: "/projects/umkm-pos/pengelolaan-toko.png",
+        alt: "Pengelolaan Toko",
+      },
+    ],
+    technologies: [
+      {
+        name: "Laravel",
+        icon: SiLaravel,
+        color: "bg-[#FF2D20]/20",
+      },
+      {
+        name: "PHP",
+        icon: SiPhp,
+        color: "bg-[#06B6D4]/20",
+      },
+      {
+        name: "Alpine.js",
+        icon: SiAlpinedotjs,
+        color: "bg-[#8BC0D0]/20",
+      },
+      {
+        name: "TailwindCSS",
+        icon: SiTailwindcss,
+        color: "bg-[#06B6D4]/20",
+      },
+      {
+        name: "MySQL",
+        icon: SiMysql,
+        color: "bg-[#4479A1]/20",
+      },
+      {
+        name: "Vite",
+        icon: SiVite,
+        color: "bg-[#646CFF]/20",
+      },
+    ],
+    demo: "https://umkm-pos-web-production.up.railway.app/login",
+    github: "https://github.com/lazkerz/umkm-pos",
+    type: "Web",
   },
 ];

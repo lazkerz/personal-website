@@ -1,7 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 'use client';
 
-import { ArrowLeft, ChevronLeft, ChevronRight } from "lucide-react";
+import { ArrowLeft, ChevronLeft, ChevronRight, Github } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/atom/button";
 import { projects } from "@/lib/constants/projects";
@@ -121,35 +121,54 @@ export default function ProjectDetail({ params }: { params: { id: string } }) {
             )}
           </div>
 
-          {/* Demo Button */}
-          {project.demo && (
-            <div className="flex justify-center">
-              <Button
-                asChild
-                className="bg-gray-900 hover:bg-gray-800 text-white px-8 py-3 rounded-lg"
-              >
-                <a 
-                  href={project.demo} 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2"
+          {/* Demo & Source Buttons */}
+          {(project.demo || project.github) && (
+            <div className="flex justify-center gap-4">
+              {project.demo && (
+                <Button
+                  asChild
+                  className="bg-gray-900 hover:bg-gray-800 text-white px-8 py-3 rounded-lg"
                 >
-                  View Demo
-                  <svg
-                    className="w-4 h-4"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
+                  <a
+                    href={project.demo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2"
                   >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
-                    />
-                  </svg>
-                </a>
-              </Button>
+                    View Demo
+                    <svg
+                      className="w-4 h-4"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
+                      />
+                    </svg>
+                  </a>
+                </Button>
+              )}
+              {project.github && (
+                <Button
+                  asChild
+                  variant="outline"
+                  className="px-8 py-3 rounded-lg"
+                >
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2"
+                  >
+                    <Github className="w-4 h-4" />
+                    View Source
+                  </a>
+                </Button>
+              )}
             </div>
           )}
         </div>
