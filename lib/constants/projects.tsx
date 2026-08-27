@@ -85,6 +85,73 @@ export const projects: Project[] = [
   type: "Web",
   },
   {
+    id: 14,
+    title: "UMKM POS - Point-of-Sale & Inventory System",
+    description:
+      "A multi-tenant POS and inventory management system built for small Indonesian coffee shop businesses (UMKM) with multiple branches. Implements real-time stock validation during checkout with database-level locking to prevent overselling under concurrent transactions, role-based access separating owners (multi-store oversight) from staff (single-store access), and automated multi-branch financial reporting exportable as PDF/Excel.",
+    images: [
+      {
+        url: "/projects/umkm-pos/dashboard-utama.png",
+        alt: "Dashboard Utama",
+      },
+      {
+        url: "/projects/umkm-pos/kasir.png",
+        alt: "Kasir",
+      },
+      {
+        url: "/projects/umkm-pos/laporan-toko.png",
+        alt: "Laporan Toko",
+      },
+      {
+        url: "/projects/umkm-pos/riwayat-pemesanan.png",
+        alt: "Riwayat Pemesanan",
+      },
+      {
+        url: "/projects/umkm-pos/menu-manajemen-toko.png",
+        alt: "Salah satu menu manajemen toko",
+      },
+      {
+        url: "/projects/umkm-pos/pengelolaan-toko.png",
+        alt: "Pengelolaan Toko",
+      },
+    ],
+    technologies: [
+      {
+        name: "Laravel",
+        icon: SiLaravel,
+        color: "bg-[#FF2D20]/20",
+      },
+      {
+        name: "PHP",
+        icon: SiPhp,
+        color: "bg-[#06B6D4]/20",
+      },
+      {
+        name: "Alpine.js",
+        icon: SiAlpinedotjs,
+        color: "bg-[#8BC0D0]/20",
+      },
+      {
+        name: "TailwindCSS",
+        icon: SiTailwindcss,
+        color: "bg-[#06B6D4]/20",
+      },
+      {
+        name: "MySQL",
+        icon: SiMysql,
+        color: "bg-[#4479A1]/20",
+      },
+      {
+        name: "Vite",
+        icon: SiVite,
+        color: "bg-[#646CFF]/20",
+      },
+    ],
+    demo: "https://umkm-pos-web-production.up.railway.app/login",
+    github: "https://github.com/lazkerz/umkm-pos",
+    type: "Web",
+  },
+  {
     id: 2,
     title: "Samosir Live",
     description: "Operational analytics platform built for PT Telkomsel to solve a critical business problem: sales teams across 6 regional branches had no real-time visibility into outlet performance — reports took 2-3 days and were often inaccurate by the time they arrived. I gathered requirements from sales and marketing stakeholders, defined the data structure and KPIs that mattered to the business, and designed the system to pull data from enterprise infrastructure. The result: 200+ active users now monitor outlet performance, sales tracking, and cross-branch coordination in real-time — reducing report lag from days to seconds.",
@@ -755,74 +822,5 @@ export const projects: Project[] = [
     ],
     demo: "",
     type: "Mobile",
-  },
-
-  //Project Web
-  {
-    id: 14,
-    title: "UMKM POS — Point-of-Sale & Inventory System",
-    description:
-      "A multi-tenant POS and inventory management system built for small Indonesian coffee shop businesses (UMKM) with multiple branches. Implements real-time stock validation during checkout with database-level locking to prevent overselling under concurrent transactions, role-based access separating owners (multi-store oversight) from staff (single-store access), and automated multi-branch financial reporting exportable as PDF/Excel.",
-    images: [
-      {
-        url: "/projects/umkm-pos/dashboard-utama.png",
-        alt: "Dashboard Utama",
-      },
-      {
-        url: "/projects/umkm-pos/kasir.png",
-        alt: "Kasir",
-      },
-      {
-        url: "/projects/umkm-pos/laporan-toko.png",
-        alt: "Laporan Toko",
-      },
-      {
-        url: "/projects/umkm-pos/riwayat-pemesanan.png",
-        alt: "Riwayat Pemesanan",
-      },
-      {
-        url: "/projects/umkm-pos/menu-manajemen-toko.png",
-        alt: "Salah satu menu manajemen toko",
-      },
-      {
-        url: "/projects/umkm-pos/pengelolaan-toko.png",
-        alt: "Pengelolaan Toko",
-      },
-    ],
-    technologies: [
-      {
-        name: "Laravel",
-        icon: SiLaravel,
-        color: "bg-[#FF2D20]/20",
-      },
-      {
-        name: "PHP",
-        icon: SiPhp,
-        color: "bg-[#06B6D4]/20",
-      },
-      {
-        name: "Alpine.js",
-        icon: SiAlpinedotjs,
-        color: "bg-[#8BC0D0]/20",
-      },
-      {
-        name: "TailwindCSS",
-        icon: SiTailwindcss,
-        color: "bg-[#06B6D4]/20",
-      },
-      {
-        name: "MySQL",
-        icon: SiMysql,
-        color: "bg-[#4479A1]/20",
-      },
-      {
-        name: "Vite",
-        icon: SiVite,
-        color: "bg-[#646CFF]/20",
-      },
-    ],
-    demo: "https://umkm-pos-web-production.up.railway.app/login",
-    github: "https://github.com/lazkerz/umkm-pos",
-    type: "Web",
   },
 ];
