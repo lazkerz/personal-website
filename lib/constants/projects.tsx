@@ -123,73 +123,73 @@ export const projects: Project[] = [
   demo: "",
   type: "Web",
   },
-  {
-    id: 15,
-    title: "UMKM POS - Point-of-Sale & Inventory System",
-    description:
-      "A multi-tenant POS and inventory management system built for small Indonesian coffee shop businesses (UMKM) with multiple branches. Implements real-time stock validation during checkout with database-level locking to prevent overselling under concurrent transactions, role-based access separating owners (multi-store oversight) from staff (single-store access), and automated multi-branch financial reporting exportable as PDF/Excel.",
-    images: [
-      {
-        url: "/projects/umkm-pos/dashboard-utama.png",
-        alt: "Dashboard Utama",
-      },
-      {
-        url: "/projects/umkm-pos/kasir.png",
-        alt: "Kasir",
-      },
-      {
-        url: "/projects/umkm-pos/laporan-toko.png",
-        alt: "Laporan Toko",
-      },
-      {
-        url: "/projects/umkm-pos/riwayat-pemesanan.png",
-        alt: "Riwayat Pemesanan",
-      },
-      {
-        url: "/projects/umkm-pos/menu-manajemen-toko.png",
-        alt: "Salah satu menu manajemen toko",
-      },
-      {
-        url: "/projects/umkm-pos/pengelolaan-toko.png",
-        alt: "Pengelolaan Toko",
-      },
-    ],
-    technologies: [
-      {
-        name: "Laravel",
-        icon: SiLaravel,
-        color: "bg-[#FF2D20]/20",
-      },
-      {
-        name: "PHP",
-        icon: SiPhp,
-        color: "bg-[#06B6D4]/20",
-      },
-      {
-        name: "Alpine.js",
-        icon: SiAlpinedotjs,
-        color: "bg-[#8BC0D0]/20",
-      },
-      {
-        name: "TailwindCSS",
-        icon: SiTailwindcss,
-        color: "bg-[#06B6D4]/20",
-      },
-      {
-        name: "MySQL",
-        icon: SiMysql,
-        color: "bg-[#4479A1]/20",
-      },
-      {
-        name: "Vite",
-        icon: SiVite,
-        color: "bg-[#646CFF]/20",
-      },
-    ],
-    demo: "https://umkm-pos-web-production.up.railway.app/login",
-    github: "https://github.com/lazkerz/umkm-pos",
-    type: "Web",
-  },
+  // {
+  //   id: 15,
+  //   title: "UMKM POS - Point-of-Sale & Inventory System",
+  //   description:
+  //     "A multi-tenant POS and inventory management system built for small Indonesian coffee shop businesses (UMKM) with multiple branches. Implements real-time stock validation during checkout with database-level locking to prevent overselling under concurrent transactions, role-based access separating owners (multi-store oversight) from staff (single-store access), and automated multi-branch financial reporting exportable as PDF/Excel.",
+  //   images: [
+  //     {
+  //       url: "/projects/umkm-pos/dashboard-utama.png",
+  //       alt: "Dashboard Utama",
+  //     },
+  //     {
+  //       url: "/projects/umkm-pos/kasir.png",
+  //       alt: "Kasir",
+  //     },
+  //     {
+  //       url: "/projects/umkm-pos/laporan-toko.png",
+  //       alt: "Laporan Toko",
+  //     },
+  //     {
+  //       url: "/projects/umkm-pos/riwayat-pemesanan.png",
+  //       alt: "Riwayat Pemesanan",
+  //     },
+  //     {
+  //       url: "/projects/umkm-pos/menu-manajemen-toko.png",
+  //       alt: "Salah satu menu manajemen toko",
+  //     },
+  //     {
+  //       url: "/projects/umkm-pos/pengelolaan-toko.png",
+  //       alt: "Pengelolaan Toko",
+  //     },
+  //   ],
+  //   technologies: [
+  //     {
+  //       name: "Laravel",
+  //       icon: SiLaravel,
+  //       color: "bg-[#FF2D20]/20",
+  //     },
+  //     {
+  //       name: "PHP",
+  //       icon: SiPhp,
+  //       color: "bg-[#06B6D4]/20",
+  //     },
+  //     {
+  //       name: "Alpine.js",
+  //       icon: SiAlpinedotjs,
+  //       color: "bg-[#8BC0D0]/20",
+  //     },
+  //     {
+  //       name: "TailwindCSS",
+  //       icon: SiTailwindcss,
+  //       color: "bg-[#06B6D4]/20",
+  //     },
+  //     {
+  //       name: "MySQL",
+  //       icon: SiMysql,
+  //       color: "bg-[#4479A1]/20",
+  //     },
+  //     {
+  //       name: "Vite",
+  //       icon: SiVite,
+  //       color: "bg-[#646CFF]/20",
+  //     },
+  //   ],
+  //   demo: "https://umkm-pos-web-production.up.railway.app/login",
+  //   github: "https://github.com/lazkerz/umkm-pos",
+  //   type: "Web",
+  // },
   {
     id: 2,
     title: "Samosir Live",
@@ -330,99 +330,99 @@ export const projects: Project[] = [
     github: "https://github.com/rezhajamil/siphani",
     type: "Web",
   },
-  {
-    id: 4,
-    title: "Sistem Report Honor Senat Polmed",
-    description: "Identified and solved a manual process problem at Politeknik Negeri Medan: senate honor disbursements were calculated manually from attendance records, causing errors and delays. I analyzed the existing workflow, gathered requirements from the admin team, and designed an automated system that calculates honorarium based on meeting participation and generates accurate reports. The system eliminated manual calculation errors and reduced processing time significantly. Live at senat.polmed.ac.id.",
-    images: [
-      {
-        url: "/projects/senat/senat-preview.png",
-        alt: "Senat Preview 1",
-      },
-      {
-        url: "/projects/senat/senat-preview2.jpg",
-        alt: "Senat Preview 2",
-      },
-      {
-        url: "/projects/senat/senat-preview3.png",
-        alt: "Senat Preview 3",
-      },
-    ],
-    technologies: [
-      {
-        name: "PHP",
-        icon: SiPhp,
-        color: "bg-[#06B6D4]/20",
-      },
-      {
-        name: "Laravel",
-        icon: SiLaravel,
-        color: "bg-[#FF2D20]/20",
-      },
-      {
-        name: "TailwindCSS",
-        icon: SiTailwindcss,
-        color: "bg-[#06B6D4]/20",
-      },
-      {
-        name: "MySQL",
-        icon: SiMysql,
-        color: "bg-[#4479A1]/20",
-      },
-      {
-        name: "Figma",
-        icon: SiFigma,
-        color: "bg-[#F24E1E]/20",
-      },
-    ],
-    demo: "",
-    github: "https://github.com/Sistem-Report-Honor/Report-Honor",
-    type: "Web",
-  },
-  {
-    id: 5,
-    title: "SIMKATMAWA",
-    description: "Student achievement tracking system built for Politeknik Negeri Medan to solve a data visibility problem: student achievement data was scattered and unstructured, making it difficult for management to track performance trends. I designed a centralized system that organizes, visualizes, and analyzes student achievement data — providing management with clear insights for academic decision-making.",
-    images: [
-      {
-        url: "/projects/simkatmawa/simkatmawa-preview.png",
-        alt: "Simkatmawa Preview 1",
-      },
-      {
-        url: "/projects/simkatmawa/simkatmawa-preview2.jpg",
-        alt: "Senat Preview 2",
-      },
-    ],
-    technologies: [
-      {
-        name: "PHP",
-        icon: SiPhp,
-        color: "bg-[#06B6D4]/20",
-      },
-      {
-        name: "Laravel",
-        icon: SiLaravel,
-        color: "bg-[#FF2D20]/20",
-      },
-      {
-        name: "TailwindCSS",
-        icon: SiTailwindcss,
-        color: "bg-[#06B6D4]/20",
-      },
-      {
-        name: "MySQL",
-        icon: SiMysql,
-        color: "bg-[#4479A1]/20",
-      },
-      {
-        name: "Figma",
-        icon: SiFigma,
-        color: "bg-[#F24E1E]/20",
-      },
-    ],
-    demo: "",
-    type: "Web",
-  },
+  // {
+  //   id: 4,
+  //   title: "Sistem Report Honor Senat Polmed",
+  //   description: "Identified and solved a manual process problem at Politeknik Negeri Medan: senate honor disbursements were calculated manually from attendance records, causing errors and delays. I analyzed the existing workflow, gathered requirements from the admin team, and designed an automated system that calculates honorarium based on meeting participation and generates accurate reports. The system eliminated manual calculation errors and reduced processing time significantly. Live at senat.polmed.ac.id.",
+  //   images: [
+  //     {
+  //       url: "/projects/senat/senat-preview.png",
+  //       alt: "Senat Preview 1",
+  //     },
+  //     {
+  //       url: "/projects/senat/senat-preview2.jpg",
+  //       alt: "Senat Preview 2",
+  //     },
+  //     {
+  //       url: "/projects/senat/senat-preview3.png",
+  //       alt: "Senat Preview 3",
+  //     },
+  //   ],
+  //   technologies: [
+  //     {
+  //       name: "PHP",
+  //       icon: SiPhp,
+  //       color: "bg-[#06B6D4]/20",
+  //     },
+  //     {
+  //       name: "Laravel",
+  //       icon: SiLaravel,
+  //       color: "bg-[#FF2D20]/20",
+  //     },
+  //     {
+  //       name: "TailwindCSS",
+  //       icon: SiTailwindcss,
+  //       color: "bg-[#06B6D4]/20",
+  //     },
+  //     {
+  //       name: "MySQL",
+  //       icon: SiMysql,
+  //       color: "bg-[#4479A1]/20",
+  //     },
+  //     {
+  //       name: "Figma",
+  //       icon: SiFigma,
+  //       color: "bg-[#F24E1E]/20",
+  //     },
+  //   ],
+  //   demo: "",
+  //   github: "https://github.com/Sistem-Report-Honor/Report-Honor",
+  //   type: "Web",
+  // },
+  // {
+  //   id: 5,
+  //   title: "SIMKATMAWA",
+  //   description: "Student achievement tracking system built for Politeknik Negeri Medan to solve a data visibility problem: student achievement data was scattered and unstructured, making it difficult for management to track performance trends. I designed a centralized system that organizes, visualizes, and analyzes student achievement data — providing management with clear insights for academic decision-making.",
+  //   images: [
+  //     {
+  //       url: "/projects/simkatmawa/simkatmawa-preview.png",
+  //       alt: "Simkatmawa Preview 1",
+  //     },
+  //     {
+  //       url: "/projects/simkatmawa/simkatmawa-preview2.jpg",
+  //       alt: "Senat Preview 2",
+  //     },
+  //   ],
+  //   technologies: [
+  //     {
+  //       name: "PHP",
+  //       icon: SiPhp,
+  //       color: "bg-[#06B6D4]/20",
+  //     },
+  //     {
+  //       name: "Laravel",
+  //       icon: SiLaravel,
+  //       color: "bg-[#FF2D20]/20",
+  //     },
+  //     {
+  //       name: "TailwindCSS",
+  //       icon: SiTailwindcss,
+  //       color: "bg-[#06B6D4]/20",
+  //     },
+  //     {
+  //       name: "MySQL",
+  //       icon: SiMysql,
+  //       color: "bg-[#4479A1]/20",
+  //     },
+  //     {
+  //       name: "Figma",
+  //       icon: SiFigma,
+  //       color: "bg-[#F24E1E]/20",
+  //     },
+  //   ],
+  //   demo: "",
+  //   type: "Web",
+  // },
   {
     id: 6,
     title: "Web Pelaporan Satgas Polmed",
@@ -541,60 +541,60 @@ export const projects: Project[] = [
     demo: "",
     type: "Web",
   },
-  {
-    id: 8,
-    title: "KIKI Wedding",
-    description:
-      "A comprehensive platform for booking complete wedding packages, connecting you with top vendors for venues, decorations, photography, and more. Find and customize everything you need for your dream wedding in one place",
-    images: [
-      {
-        url: "/projects/wedding/wedding-preview.jpg",
-        alt: "fastfixx Preview 1",
-      },
-      {
-        url: "/projects/wedding/wedding-preview2.jpg",
-        alt: "fastfixx Preview 2",
-      },
-      {
-        url: "/projects/wedding/wedding-preview3.jpg",
-        alt: "fastfixx Preview 3",
-      },
-    ],
-    technologies: [
-      {
-        name: "Javascript",
-        icon: SiJavascript,
-        color: "bg-[#06B6D4]/20",
-      },
-      {
-        name: "Node Js",
-        icon: SiNodedotjs,
-        color: "bg-[#FF2D20]/20",
-      },
-      {
-        name: "Express Js",
-        icon: SiExpress,
-        color: "bg-[#FF2D20]/20",
-      },
-      {
-        name: "React",
-        icon: SiReact,
-        color: "bg-[#FF2D20]/20",
-      },
-      {
-        name: "MySQL",
-        icon: SiMysql,
-        color: "bg-[#4479A1]/20",
-      },
-      {
-        name: "Figma",
-        icon: SiFigma,
-        color: "bg-[#F24E1E]/20",
-      },
-    ],
-    demo: "",
-    type: "Web",
-  },
+  // {
+  //   id: 8,
+  //   title: "KIKI Wedding",
+  //   description:
+  //     "A comprehensive platform for booking complete wedding packages, connecting you with top vendors for venues, decorations, photography, and more. Find and customize everything you need for your dream wedding in one place",
+  //   images: [
+  //     {
+  //       url: "/projects/wedding/wedding-preview.jpg",
+  //       alt: "fastfixx Preview 1",
+  //     },
+  //     {
+  //       url: "/projects/wedding/wedding-preview2.jpg",
+  //       alt: "fastfixx Preview 2",
+  //     },
+  //     {
+  //       url: "/projects/wedding/wedding-preview3.jpg",
+  //       alt: "fastfixx Preview 3",
+  //     },
+  //   ],
+  //   technologies: [
+  //     {
+  //       name: "Javascript",
+  //       icon: SiJavascript,
+  //       color: "bg-[#06B6D4]/20",
+  //     },
+  //     {
+  //       name: "Node Js",
+  //       icon: SiNodedotjs,
+  //       color: "bg-[#FF2D20]/20",
+  //     },
+  //     {
+  //       name: "Express Js",
+  //       icon: SiExpress,
+  //       color: "bg-[#FF2D20]/20",
+  //     },
+  //     {
+  //       name: "React",
+  //       icon: SiReact,
+  //       color: "bg-[#FF2D20]/20",
+  //     },
+  //     {
+  //       name: "MySQL",
+  //       icon: SiMysql,
+  //       color: "bg-[#4479A1]/20",
+  //     },
+  //     {
+  //       name: "Figma",
+  //       icon: SiFigma,
+  //       color: "bg-[#F24E1E]/20",
+  //     },
+  //   ],
+  //   demo: "",
+  //   type: "Web",
+  // },
 
   //Project Mobile
   {
