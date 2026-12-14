@@ -23,6 +23,10 @@ import {
   SiChartdotjs,
   SiAlpinedotjs,
   SiVite,
+  SiVuedotjs,
+  SiGo,
+  SiRedis,
+  SiDocker,
 } from "react-icons/si";
 import { IconType } from "react-icons";
 
@@ -51,6 +55,32 @@ export interface Project {
 export const projects: Project[] = [
 
   //Project Web
+  {
+    id: 16,
+    title: "Juara Kelas - School Quiz & Competition Platform",
+    description:
+      "A school competition and quiz platform designed for ~1,000 student accounts with wave-based competitions. Admins build question banks and configurable tiered scoring (difficulty, speed, bonus); students take timed quizzes, collect emblems, and see rankings. Backend is a Go modular monolith (auth, school, competition, reward) where answer submission, scoring, and rewards are idempotent, with hierarchical admin roles scoped by region, single-session login, and rate-limited WhatsApp OTP verification. Mobile-first Vue 3 frontend. All data in the public repo is dummy.",
+    images: [
+      { url: "/projects/juara-kelas/desktop-01-login-siswa.png", alt: "Student landing page" },
+      { url: "/projects/juara-kelas/desktop-02-admin-dashboard.png", alt: "Admin dashboard" },
+      { url: "/projects/juara-kelas/desktop-03-admin-soal.png", alt: "Competition and question management" },
+      { url: "/projects/juara-kelas/desktop-04-admin-siswa.png", alt: "Student master data" },
+      { url: "/projects/juara-kelas/hp-01-login-siswa.png", alt: "Student landing page (mobile)" },
+      { url: "/projects/juara-kelas/hp-03-admin-soal.png", alt: "Competition management (mobile)" },
+    ],
+    technologies: [
+      { name: "Vue 3", icon: SiVuedotjs, color: "bg-[#4FC08D]/20" },
+      { name: "TypeScript", icon: SiTypescript, color: "bg-[#3178C6]/20" },
+      { name: "TailwindCSS", icon: SiTailwindcss, color: "bg-[#06B6D4]/20" },
+      { name: "Go", icon: SiGo, color: "bg-[#00ADD8]/20" },
+      { name: "PostgreSQL", icon: SiPostgresql, color: "bg-[#4479A1]/20" },
+      { name: "Redis", icon: SiRedis, color: "bg-[#DC382D]/20" },
+      { name: "Docker", icon: SiDocker, color: "bg-[#2496ED]/20" },
+    ],
+    demo: "https://juarapintar.com",
+    github: "https://github.com/lazkerz/juara-kelas",
+    type: "Web",
+  },
   {
   id: 1,
   title: "Sales Analytics & Automation Platform",
@@ -83,6 +113,73 @@ export const projects: Project[] = [
   ],
   demo: "",
   type: "Web",
+  },
+  {
+    id: 15,
+    title: "UMKM POS - Point-of-Sale & Inventory System",
+    description:
+      "A multi-tenant POS and inventory management system built for small Indonesian coffee shop businesses (UMKM) with multiple branches. Implements real-time stock validation during checkout with database-level locking to prevent overselling under concurrent transactions, role-based access separating owners (multi-store oversight) from staff (single-store access), and automated multi-branch financial reporting exportable as PDF/Excel.",
+    images: [
+      {
+        url: "/projects/umkm-pos/dashboard-utama.png",
+        alt: "Dashboard Utama",
+      },
+      {
+        url: "/projects/umkm-pos/kasir.png",
+        alt: "Kasir",
+      },
+      {
+        url: "/projects/umkm-pos/laporan-toko.png",
+        alt: "Laporan Toko",
+      },
+      {
+        url: "/projects/umkm-pos/riwayat-pemesanan.png",
+        alt: "Riwayat Pemesanan",
+      },
+      {
+        url: "/projects/umkm-pos/menu-manajemen-toko.png",
+        alt: "Salah satu menu manajemen toko",
+      },
+      {
+        url: "/projects/umkm-pos/pengelolaan-toko.png",
+        alt: "Pengelolaan Toko",
+      },
+    ],
+    technologies: [
+      {
+        name: "Laravel",
+        icon: SiLaravel,
+        color: "bg-[#FF2D20]/20",
+      },
+      {
+        name: "PHP",
+        icon: SiPhp,
+        color: "bg-[#06B6D4]/20",
+      },
+      {
+        name: "Alpine.js",
+        icon: SiAlpinedotjs,
+        color: "bg-[#8BC0D0]/20",
+      },
+      {
+        name: "TailwindCSS",
+        icon: SiTailwindcss,
+        color: "bg-[#06B6D4]/20",
+      },
+      {
+        name: "MySQL",
+        icon: SiMysql,
+        color: "bg-[#4479A1]/20",
+      },
+      {
+        name: "Vite",
+        icon: SiVite,
+        color: "bg-[#646CFF]/20",
+      },
+    ],
+    demo: "https://umkm-pos-web-production.up.railway.app/login",
+    github: "https://github.com/lazkerz/umkm-pos",
+    type: "Web",
   },
   {
     id: 14,
