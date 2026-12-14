@@ -53,7 +53,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
           <CardContent className="p-6 flex flex-col h-full">
             <div className="mb-4">
               
-              <h3 className="text-xl font-semibold text-gray-900 mb-2">{title}</h3>
+              <h3 className="text-xl font-semibold text-gray-900 mb-2 pr-14">{title}</h3>
               
               <p className="text-sm text-gray-600 line-clamp-2 mb-4">
                 {description}
@@ -77,11 +77,12 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
             </div>
 
             {/* Preview Image */}
-            <div className="mt-auto relative flex-grow">
+            {/* min-h-0 + absolute: the image's own height must not stretch the card */}
+            <div className="relative flex-1 min-h-0">
               <img
                 src={thumbnailImage.url}
                 alt={thumbnailImage.alt}
-                className="w-full h-full object-cover rounded-lg"
+                className="absolute inset-0 w-full h-full object-cover object-top rounded-lg"
               />
             </div>
 

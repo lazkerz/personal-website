@@ -61,6 +61,7 @@ export const projects: Project[] = [
     description:
       "A school competition and quiz platform designed for ~15,000 student accounts with wave-based competitions. Admins build question banks and configurable tiered scoring (difficulty, speed, bonus); students take timed quizzes, collect emblems, and see rankings. Backend is a Go modular monolith (auth, school, competition, reward) where answer submission, scoring, and rewards are idempotent, with hierarchical admin roles scoped by region, single-session login, and rate-limited WhatsApp OTP verification. Mobile-first Vue 3 frontend. All data in the public repo is dummy.",
     images: [
+      { url: "/projects/juara-kelas/cover.jpg", alt: "Admin dashboard on a laptop with the student mobile app on two phones" },
       { url: "/projects/juara-kelas/live-01-landing.jpg", alt: "Student landing page" },
       { url: "/projects/juara-kelas/live-02-daftar-1.jpg", alt: "Registration step 1: personal data" },
       { url: "/projects/juara-kelas/live-03-daftar-2.jpg", alt: "Registration step 2: WhatsApp number and password rules" },
