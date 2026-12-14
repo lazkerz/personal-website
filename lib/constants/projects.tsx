@@ -59,7 +59,7 @@ export const projects: Project[] = [
     id: 16,
     title: "Juara Kelas - School Quiz & Competition Platform",
     description:
-      "A school competition and quiz platform designed for ~1,000 student accounts with wave-based competitions. Admins build question banks and configurable tiered scoring (difficulty, speed, bonus); students take timed quizzes, collect emblems, and see rankings. Backend is a Go modular monolith (auth, school, competition, reward) where answer submission, scoring, and rewards are idempotent, with hierarchical admin roles scoped by region, single-session login, and rate-limited WhatsApp OTP verification. Mobile-first Vue 3 frontend. All data in the public repo is dummy.",
+      "A school competition and quiz platform designed for ~15,000 student accounts with wave-based competitions. Admins build question banks and configurable tiered scoring (difficulty, speed, bonus); students take timed quizzes, collect emblems, and see rankings. Backend is a Go modular monolith (auth, school, competition, reward) where answer submission, scoring, and rewards are idempotent, with hierarchical admin roles scoped by region, single-session login, and rate-limited WhatsApp OTP verification. Mobile-first Vue 3 frontend. All data in the public repo is dummy.",
     images: [
       { url: "/projects/juara-kelas/desktop-01-login-siswa.png", alt: "Student landing page" },
       { url: "/projects/juara-kelas/desktop-02-admin-dashboard.png", alt: "Admin dashboard" },
